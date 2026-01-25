@@ -76,7 +76,7 @@ python3 vis_det.py --DATA_ROOT ../../data/newbasketball_test_videos --inference_
 # 需要关注代码
 ## src/train.py 59-64行
 通过opt.pretrain_model来控制使用的backbone
-opt.pretrain_model = coco时用到yolo-v8-m作为哦backbone
+opt.pretrain_model = coco时用到yolo-v8-m作为backbone
 opt.pretrain_model == 'multisports'时用到之前的投球检测的模型文件
 
 ```
